@@ -1,5 +1,9 @@
 <?php
 
-Flight::register('db', 'PDO', [
-    'sqlite:' . __DIR__ . '/../../database/app.sqlite'
-]);
+return [
+    'host' => 'localhost',
+    'dbname' => 'flightmoto',
+    'user' => 'root',
+    'password' => '',
+    'charset' => 'utf8mb4'
+];

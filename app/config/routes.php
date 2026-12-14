@@ -1,5 +1,11 @@
 <?php
 
-Flight::route('/', function() {
-    echo "Bienvenue dans Flight MVC + SQLite";
+Flight::route('/test-db', function() {
+
+    $db = Flight::get('db');
+
+    $result = $db->query('SELECT DATABASE()')->fetch();
+
+    echo 'Connexion réussie ! Base : ' . $result['DATABASE()'];
+
 });
