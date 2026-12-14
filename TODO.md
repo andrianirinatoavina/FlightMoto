@@ -43,27 +43,27 @@
 
 ## 0. Préparation
 
-| ✔       | Tâche                                                                      | Qui     | Statut  | Remarque |
-| ------- | -------------------------------------------------------------------------- | ------- | ------- | -------- |
-| \[ x \] | Dépôt Git créé et partagé avec l'enseignant                                | Toavina | Fait    |          |
-| \[ x \] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Dylan   | Fait    |          |
-| \[ x \] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Toavina | Fait    |          |
-| \[ x \] | Connexion à la base configurée et testée                                   | Toavina | A faire |          |
-| \[ x \] | Répartition des tâches entre les deux membres du binôme                    | Dylan   | Fait    |          |
-| \[ x \] | Lecture complète du sujet et liste des questions au besoin                 | Dylan   | Fait    |          |
+| ✔ | Tâche | Qui | Statut | Remarque |
+| --- | --- | --- | --- | --- |
+| \[ x \] | Dépôt Git créé et partagé avec l'enseignant | Toavina | Fait |  |
+| \[ x \] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Dylan | Fait |  |
+| \[ x \] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Toavina | Fait |  |
+| \[ x \] | Connexion à la base configurée et testée | Toavina | A faire |  |
+| \[ x \] | Répartition des tâches entre les deux membres du binôme | Dylan | Fait |  |
+| \[ x \] | Lecture complète du sujet et liste des questions au besoin | Dylan | Fait |  |
 
 ## 1. Conception de la base de données
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 | --- | --- | --- | --- | --- |
-| \[ \] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |  | À faire |  |
-| \[ \] | Modèle conceptuel de données (MCD) dessiné |  | À faire |  |
-| \[ \] | Modèle logique de données (MLD) rédigé |  | À faire |  |
-| \[ \] | Tables de référence : motos, livreurs, dépôts, zones de livraison |  | À faire |  |
-| \[ \] | Distance en km définie par couple (dépôt de départ, zone de livraison) |  | À faire |  |
-| \[ \] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |  | À faire |  |
-| \[ \] | Table des pannes de moto (date de début, date de fin) |  | À faire |  |
-| \[ \] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) |  | À faire |  |
+| \[ \] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Toavina | À faire |  |
+| \[ \] | Modèle conceptuel de données (MCD) dessiné | Toavina | À faire |  |
+| \[ \] | Modèle logique de données (MLD) rédigé | Toavina | À faire |  |
+| \[ \] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Toavina | À faire |  |
+| \[ \] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Toavina | À faire |  |
+| \[ \] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | Toavina | À faire |  |
+| \[ \] | Table des pannes de moto (date de début, date de fin) | Toavina | À faire |  |
+| \[ \] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | Toavina | À faire |  |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
