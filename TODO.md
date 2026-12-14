@@ -48,8 +48,8 @@
 | \[ x \] | Dépôt Git créé et partagé avec l'enseignant                                | Toavina | Fait    |          |
 | \[ x \] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Dylan   | Fait    |          |
 | \[ x \] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | Toavina | Fait    |          |
-| \[ x \] | Connexion à la base configurée et testée                                   | Dylan   | A faire |          |
-| \[ x \] | Répartition des tâches entre les deux membres du binôme                    | Toavina | Fait    |          |
+| \[ x \] | Connexion à la base configurée et testée                                   | Toavina | A faire |          |
+| \[ x \] | Répartition des tâches entre les deux membres du binôme                    | Dylan   | Fait    |          |
 | \[ x \] | Lecture complète du sujet et liste des questions au besoin                 | Dylan   | Fait    |          |
 
 ## 1. Conception de la base de données
